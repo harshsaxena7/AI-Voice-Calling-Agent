@@ -1,0 +1,31 @@
+{
+    "name": "parenting-care-voice-agent",
+    "version": "1.0.0",
+    "description": "Parenting Care Voice Agent Backend",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@deepgram/sdk": "^4.11.2",
+        "@google/generative-ai": "^0.24.1",
+        "@langchain/google-genai": "^2.1.0",
+        "aws-sdk": "^2.1693.0",
+        "axios": "^1.13.2",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1",
+        "langchain": "^1.2.0",
+        "mongoose": "^9.0.1",
+        "node-cron": "^4.2.1",
+        "node-fetch": "^3.3.2",
+        "openai": "^6.10.0",
+        "qs": "^6.14.0",
+        "ws": "^8.18.3"
+    }
+}
